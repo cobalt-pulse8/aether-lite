@@ -1,0 +1,2 @@
+-- aether-lite — minimal Lua helper module
+-- Author: @cobalt-pulse8
